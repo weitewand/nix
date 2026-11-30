@@ -9,16 +9,13 @@
 
   home.packages = [
     pkgs.uv
-    #pkgs.texliveMedium
-    (pkgs.texlive.combine {
-    inherit (pkgs.texlive)
+    (pkgs.texliveSmall.withPackages (ps: with ps; [
       fontawesome5
       textpos
-      scheme-small
       latexmk
       biblatex
-      biber;
-    })
+      biber
+    ]))
     pkgs.pandoc
   ];
 
@@ -62,6 +59,8 @@
   # neovim
   programs.neovim = {
     enable = true;
+    withRuby = false;
+    withPython3 = false;
 
     # Use built-in package manager support
     plugins = [
