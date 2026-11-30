@@ -22,6 +22,8 @@
     ./programs/alacritty;
   home.file.".zshrc".source =
     ./programs/zsh/.zshrc;
+  home.file.".zshrc".source =
+    ./programs/zsh/.zshrc;
 
   # Git config
   programs.git = {

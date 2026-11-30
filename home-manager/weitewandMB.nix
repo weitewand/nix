@@ -19,6 +19,7 @@
       biblatex
       biber;
     })
+    pkgs.pandoc
   ];
 
   home.username = "weitewand";
@@ -36,6 +37,9 @@
     ./programs/alacritty;
   home.file.".zshrc".source =
     ./programs/zsh/.zshrc;
+  home.file.".config/starship.toml".source =
+    ./programs/starship/starship.toml;
+
 
   # Git config
   programs.git = {

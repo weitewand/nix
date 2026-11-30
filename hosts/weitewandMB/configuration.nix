@@ -68,4 +68,9 @@
     enableKeyMapping = true;
     remapCapsLockToEscape = true;
   };
+
+  #turn off automatic look-up of marked text
+  system.activationScripts.disableDataDetectors.text = ''
+    /usr/bin/defaults write NSGlobalDomain NSDataDetectorsEnabled -bool false
+  '';
 }

@@ -21,4 +21,9 @@ alias lla="eza -al"
 # Alias for darwin/nix
 alias switch="sudo darwin-rebuild switch --flake ~/.config/nix-darwin-config"
 
+# ESP-IDF dev shell (Mac only)
+if [[ "$OSTYPE" == darwin* ]]; then
+  alias idf='nix develop ~/.config/nix-darwin-config#esp-idf --command zsh'
+fi
+
 eval "$(starship init zsh)"
