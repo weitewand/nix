@@ -31,6 +31,8 @@
     pkgs.zstd
     pkgs.nmap
     pkgs.tree
+    pkgs.rustup
+    pkgs.rustlings
   ];
   
   # Declare the user that will be running `nix-darwin`.

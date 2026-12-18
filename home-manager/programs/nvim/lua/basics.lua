@@ -9,7 +9,7 @@ vim.cmd [[colorscheme onedark ]]
 local config_filetypes_2 = { "nix", "yaml", "toml", "json", "sh", "bash", "dockerfile" }
 
 -- List of filetypes to set 4-space indentation
-local config_filetypes_4 = { "py"}
+local config_filetypes_4 = { "py", "c"}
 
 -- Autocmd for these filetypes
 vim.api.nvim_create_autocmd("FileType", {
